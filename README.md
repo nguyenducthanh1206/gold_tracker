@@ -51,3 +51,9 @@ tests/                     18 test (pytest, chạy offline)
 
 ## Hạn chế
 Yahoo là endpoint không chính thức; ECB không có cuối tuần (điền bằng giá gần nhất); giá quy đổi khác giá niêm yết trong nước; chưa có xác thực cho API.
+
+## Giao diện (Streamlit)
+```bash
+streamlit run app.py
+```
+Giao diện import trực tiếp package `fxgold`, dùng chung `data/fxgold.db` với REST API. Chi tiết: [docs/FRONTEND.md](docs/FRONTEND.md).
